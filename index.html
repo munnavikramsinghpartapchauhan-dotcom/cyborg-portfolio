@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aashish Kumar | Cyber Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#04040d;
+color:white;
+overflow-x:hidden;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-2;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:sticky;
+top:0;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(8px);
+z-index:10;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00f7ff;
+text-shadow:0 0 20px cyan;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00f7ff;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+min-height:100vh;
+padding:0 8%;
+}
+
+.left{
+width:55%;
+}
+
+.left h3{
+color:#00f7ff;
+margin-bottom:15px;
+}
+
+.left h1{
+font-size:65px;
+line-height:1.2;
+margin-bottom:15px;
+}
+
+.left h2{
+color:#00f7ff;
+margin-bottom:20px;
+}
+
+.left p{
+line-height:1.8;
+font-size:18px;
+color:#d5d5d5;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+border:2px solid cyan;
+text-decoration:none;
+color:white;
+box-shadow:0 0 20px cyan;
+transition:.4s;
+}
+
+.btn:hover{
+background:cyan;
+color:black;
+}
+
+.right{
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.avatar{
+width:360px;
+height:360px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:170px;
+background:radial-gradient(circle,#00ffff,#001933,#000);
+box-shadow:0 0 50px cyan;
+animation:float 4s infinite ease-in-out;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-20px);
+}
+}
+
+section{
+padding:100px 8%;
+}
+
+h2.section-title{
+font-size:40px;
+color:#00ffff;
+margin-bottom:40px;
+text-align:center;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#0d1025;
+padding:30px;
+border:1px solid cyan;
+border-radius:15px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px cyan;
+}
+
+footer{
+text-align:center;
+padding:30px;
+border-top:1px solid #222;
+color:#bbb;
+margin-top:60px;
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<header>
+
+<div class="logo">
+AASHISH.exe
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="left">
+
+<h3>Cyber Developer Portfolio</h3>
+
+<h1>
+Aashish Kumar
+</h1>
+
+<h2>
+Computer Science Engineering Student
+</h2>
+
+<p>
+
+Student at <b>Government Polytechnic Buxar</b>.
+
+Passionate about Web Development, Python Programming, Artificial Intelligence and Cyber Technology.
+
+I enjoy building futuristic websites, learning new technologies and contributing to open-source projects through GitHub.
+
+</p>
+
+<a href="#projects" class="btn">
+Explore My Work
+</a>
+
+</div>
+
+<div class="right">
+
+<div class="avatar">
+🤖
+</div>
+
+</div>
+
+</section>
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">
+ABOUT ME
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>👨‍💻 Who Am I?</h3>
+
+<p>
+
+Hello! I'm <b>Aashish Kumar</b>, a Computer Science Engineering student at <b>Government Polytechnic Buxar</b>.
+
+I enjoy learning modern technologies and creating innovative web applications with clean, futuristic designs.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🎯 Career Goal</h3>
+
+<p>
+
+My goal is to become a skilled Software Developer and AI Engineer. Every project I build helps me improve my programming and problem-solving skills.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🚀 Interests</h3>
+
+<p>
+
+• Web Development<br>
+• Python Programming<br>
+• Artificial Intelligence<br>
+• Data Science<br>
+• Open Source<br>
+• UI/UX Design
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="section-title">
+TECHNICAL SKILLS
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌐 HTML5</h3>
+<p>Responsive webpage development and semantic HTML.</p>
+</div>
+
+<div class="card">
+<h3>🎨 CSS3</h3>
+<p>Modern layouts, animations, neon UI, Flexbox and Grid.</p>
+</div>
+
+<div class="card">
+<h3>⚡ JavaScript</h3>
+<p>Interactive websites and dynamic user experiences.</p>
+</div>
+
+<div class="card">
+<h3>🐍 Python</h3>
+<p>Programming fundamentals, automation and problem solving.</p>
+</div>
+
+<div class="card">
+<h3>💻 Git & GitHub</h3>
+<p>Version control, repositories, commits and project hosting.</p>
+</div>
+
+<div class="card">
+<h3>🤖 AI & Data Science</h3>
+<p>Currently exploring Artificial Intelligence and Data Science.</p>
+</div>
+
+</div>
+
+</section>
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects">
+
+<h2 class="section-title">
+MY PROJECTS
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🤖 Cyborg Portfolio</h3>
+
+<p>
+A futuristic cyberpunk portfolio website created using HTML, CSS and JavaScript with glowing UI, animations and responsive design.
+</p>
+
+</div>
+
+<div class="card">
+<h3>🐍 Python Programs</h3>
+
+<p>
+A collection of Python projects including calculators, file handling, loops, functions and beginner automation programs.
+</p>
+
+</div>
+
+<div class="card">
+<h3>📊 Learning Data Science</h3>
+
+<p>
+Currently learning Python libraries, data analysis, CSV files and visualization while building practical projects.
+</p>
+
+</div>
+
+<div class="card">
+<h3>🚀 Future Projects</h3>
+
+<p>
+More AI, Web Development and Open Source projects will be added as I continue learning and improving my skills.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<h2 class="section-title">
+CONTACT
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>👤 Name</h3>
+
+<p>
+Aashish Kumar
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🏫 College</h3>
+
+<p>
+Government Polytechnic Buxar
+<br>
+Computer Science Engineering Student
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💻 GitHub</h3>
+
+<p>
+Add your GitHub profile link here after creating your portfolio.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🎯 Motto</h3>
+
+<p>
+"Learning never stops. Every line of code is one step closer to excellence."
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2 style="color:#00ffff;">AASHISH.exe</h2>
+
+<br>
+
+<p>
+Designed & Developed by <strong>Aashish Kumar</strong>
+</p>
+
+<p>
+Computer Science Engineering Student
+</p>
+
+<p>
+Government Polytechnic Buxar
+</p>
+
+<br>
+
+<p>
+© 2026 All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+const canvas = document.getElementById("stars");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const stars = [];
+
+for(let i=0;i<250;i++){
+
+stars.push({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+r:Math.random()*2
+});
+
+}
+
+function animate(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+ctx.fillStyle="#00ffff";
+
+stars.forEach(star=>{
+
+ctx.beginPath();
+ctx.arc(star.x,star.y,star.r,0,Math.PI*2);
+ctx.fill();
+
+star.y+=0.5;
+
+if(star.y>canvas.height){
+star.y=0;
+star.x=Math.random()*canvas.width;
+}
+
+});
+
+requestAnimationFrame(animate);
+
+}
+
+animate();
+
+window.addEventListener("resize",()=>{
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+});
+
+</script>
+
+</body>
+</html>
